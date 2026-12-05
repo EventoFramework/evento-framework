@@ -1,5 +1,5 @@
 plugins {
-	id 'org.springframework.boot' version '4.1.2'
+	id 'org.springframework.boot' version '4.2.0'
 	id 'io.spring.dependency-management' version '1.1.7'
 	id 'java'
 	id 'maven-publish'
@@ -142,7 +142,7 @@ dependencies {
 	implementation project(':evento-transport-netty')
 
 	testImplementation 'org.assertj:assertj-core:3.27.7'
-	testImplementation 'org.awaitility:awaitility:4.3.0'
+	testImplementation 'org.awaitility:awaitility:4.4.0'
 	testImplementation "io.netty:netty-pkitesting:${nettyVersion}"
 	testImplementation "io.opentelemetry:opentelemetry-sdk-testing:${openTelemetryVersion}"
 	testImplementation "io.opentelemetry:opentelemetry-sdk:${openTelemetryVersion}"
