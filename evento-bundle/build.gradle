@@ -26,10 +26,10 @@ dependencies {
     // Gradle 9 needs the platform-launcher to discover JUnit 5 tests.
     testRuntimeOnly "org.junit.platform:junit-platform-launcher"
     testImplementation "org.assertj:assertj-core:${assertjVersion}"
-    testImplementation 'org.awaitility:awaitility:4.3.0'
+    testImplementation 'org.awaitility:awaitility:4.4.0'
     testImplementation 'org.apache.logging.log4j:log4j-slf4j2-impl:2.26.1'
 
-    implementation 'io.github.classgraph:classgraph:6.0.2'
+    implementation 'io.github.classgraph:classgraph:6.0.3'
     // Invoker proxies (EventoBundle.getInvoker); it used to come in through reflections.
     implementation 'org.javassist:javassist:3.33.0-GA'
     implementation 'org.ow2.asm:asm:9.11.1'
