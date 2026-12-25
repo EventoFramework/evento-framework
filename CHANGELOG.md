@@ -7,7 +7,7 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
-## [Unreleased]
+## [3.0.7] — 2026-12-25
 
 Security updates of the server and of its image. No code, wire or schema change.
 
