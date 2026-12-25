@@ -1,6 +1,15 @@
 # Evento Framework — status snapshot
 
-Last updated: 2026-11-19 (session 13).
+Last updated: 2026-12-25 (session 14).
+
+## Unreleased: Spring Boot 4.1.4 and the base image (2026-12-25)
+
+Security updates, no code change. Spring Boot 4.1.2 -> 4.1.4 (Tomcat 11.0.27 -> 11.0.30) in every module. The server image
+moves to the `eclipse-temurin` digests of 2026-12-21, which carry 25.0.5.1 on amd64 and arm64: the stage with Adoptium's
+JRE is gone. The JREs of both platforms match by SHA-256 (`libjvm.so`, `modules`) Adoptium's archives of November, from
+before its security incident of 2026-12-24. Spring Boot 4.2 (Dependabot #366, whose build fails) is left out.
+
+Open: cut 3.0.7 with `scripts/release.sh patch`, then move the image tag where the server is deployed.
 
 ## 3.0.6: Dependabot updates, libraries published again (2026-11-19)
 

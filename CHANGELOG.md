@@ -9,6 +9,16 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+Security updates of the server and of its image. No code, wire or schema change.
+
+### Security
+
+- **Spring Boot 4.1.4, with Tomcat 11.0.30** (was 11.0.27). Of the vulnerabilities it fixes, the ones in asynchronous
+  requests (CVE-2026-137115, CVE-2026-137599) may concern the server, whose console receives live updates that way.
+- **CVE-2026-114938 is fixed on `linux/arm64` too.** The `eclipse-temurin` base now carries Temurin 25.0.5.1+2 on both
+  platforms, so the image takes it from there and no longer replaces the runtime. The newer base also brings Ubuntu's
+  fixes published since November.
+
 ## [3.0.6] — 2026-11-19
 
 Dependency updates, and the libraries again at the same version as the server. No wire or schema change; 3.0.x and

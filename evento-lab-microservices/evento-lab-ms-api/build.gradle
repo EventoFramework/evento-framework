@@ -7,7 +7,7 @@ group = 'com.evento'
 version = "${eventoVersion}"
 java { toolchain { languageVersion = javaLanguageVersion } }
 dependencyManagement {
-    imports { mavenBom 'org.springframework.boot:spring-boot-dependencies:4.1.2' }
+    imports { mavenBom 'org.springframework.boot:spring-boot-dependencies:4.1.4' }
 }
 repositories { mavenCentral(); mavenLocal() }
 dependencies {
